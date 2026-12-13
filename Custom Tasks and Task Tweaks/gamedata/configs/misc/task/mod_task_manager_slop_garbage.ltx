@@ -102,7 +102,7 @@ task_complete_descr = hunter_gar_trader_task_4_finish
 
 precondition = {-hunter_gar_trader_task_4 =if_actor_powerful()} true, false
 prior = 195
-storyline = true
+storyline = false
 repeat_timeout = 0
 
 stage_complete = 1
@@ -125,7 +125,7 @@ task_complete_descr = hunter_gar_trader_task_5_finish
 
 precondition = {+hunter_gar_trader_task_4 -hunter_gar_trader_task_5} true, false
 prior = 195
-storyline = true
+storyline = false
 repeat_timeout = 0
 
 stage_complete = 1
@@ -154,7 +154,7 @@ task_complete_descr = hunter_gar_trader_task_6_finish
 
 precondition = {+hunter_gar_trader_task_5 -hunter_gar_trader_task_6} true, false
 prior = 195
-storyline = true
+storyline = false
 repeat_timeout = 0
 
 stage_complete = 1
@@ -173,7 +173,7 @@ on_fail 		= %=decrease_rep(0)%
 [hunter_gar_trader_task_7]
 icon = ui_iconsTotal_mutant
 prior = 195
-storyline = true
+storyline = false
 repeat_timeout = 0
 precondition = {+hunter_gar_trader_task_6 -hunter_gar_trader_task_7} true, false
 

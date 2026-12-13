@@ -1,0 +1,1 @@
+Psy regen from [Maid - Haruka] EFP Artefact System

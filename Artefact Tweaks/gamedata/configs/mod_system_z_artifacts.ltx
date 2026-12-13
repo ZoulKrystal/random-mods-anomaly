@@ -1,0 +1,754 @@
+;-- 2 msv/s = 1000 / 3870 / 3
+
+;--------------------------------------------------
+;-- CoP
+;--------------------------------------------------
+;-- CHEMBURN
+![af_blood]
+cost = 22200
+inv_weight = 0.61 ;1.22
+radiation_restore_speed = 0.0001722
+bleeding_restore_speed = 0.003
+tier = 2
+![af_blood_absorbation]
+burn_immunity = 0
+chemical_burn_immunity = 0.05
+
+![af_mincer_meat]
+cost = 31300
+inv_weight = 0.62 ;1.24
+health_restore_speed = 0.0001 ; from ShoC
+radiation_restore_speed = 0.0003444
+tier = 3
+![af_mincer_meat_absorbation]
+chemical_burn_immunity = 0.09
+shock_immunity = 0
+telepatic_immunity = 0
+
+
+;-- HEALTH REGEN
+![af_soul]
+cost = 26200
+inv_weight = 0.67 ; 1.34
+health_restore_speed = 0.0002
+radiation_restore_speed = 0.0001722
+power_restore_speed = 0
+tier = 2
+![af_soul_absorbation]
+telepatic_immunity = 0
+radiation_immunity = 0
+strike_immunity = -0.03
+wound_immunity = -0.03
+fire_wound_immunity = -0.03
+
+![af_fuzz_kolobok]
+cost = 40600
+inv_weight = 0.7 ; 1.4
+radiation_restore_speed = 0.0003444
+health_restore_speed = 0.0004
+power_restore_speed = 0
+bleeding_restore_speed = -0.005 ; from ShoC (Urchin)
+tier = 3
+![af_fuzz_kolobok_absorbation]
+burn_immunity = 0
+radiation_immunity = 0
+wound_immunity = 0.05 ; from ShoC
+
+![af_glass]
+cost = 54400
+inv_weight = 0.74 ;1.49
+radiation_restore_speed = 0.0005166
+health_restore_speed = 0.0006
+power_restore_speed = 0
+tier = 4
+![af_glass_absorbation]
+radiation_immunity = 0
+strike_immunity = -0.09
+wound_immunity = -0.09
+fire_wound_immunity = -0.09
+
+
+;-- RAD REDUCTION
+![af_medusa]
+cost = 24900
+inv_weight = 0.81 ;3.25
+radiation_restore_speed = -0.0003444
+tier = 2
+![af_medusa_absorbation]
+burn_immunity = 0
+telepatic_immunity = 0
+strike_immunity = 0
+wound_immunity = 0
+explosion_immunity = 0
+fire_wound_immunity = 0.03 ; from ShoC
+
+![af_vyvert]
+cost = 35500
+inv_weight = 0.84 ;5.07
+radiation_restore_speed = -0.0005166
+tier = 3
+![af_vyvert_absorbation]
+chemical_burn_immunity = 0
+shock_immunity = 0
+strike_immunity = 0
+wound_immunity = 0
+explosion_immunity = 0
+fire_wound_immunity = 0
+wound_immunity = 0.05 ; from ShoC
+
+![af_baloon]
+cost = 47400
+inv_weight = 0.72 ;1.44
+radiation_restore_speed = -0.0006888
+tier = 4
+![af_baloon_absorbation]
+burn_immunity = 0
+chemical_burn_immunity = 0
+telepatic_immunity = 0
+wound_immunity = 0
+
+
+;-- CARRYWEIGHT
+![af_night_star]
+cost = 33200
+inv_weight = 0.83
+radiation_restore_speed = 0.0001722
+additional_inventory_weight	= 4.0
+additional_inventory_weight2 = 4.0
+tier = 2
+![af_night_star_absorbation]
+burn_immunity = 0
+chemical_burn_immunity = 0
+fire_wound_immunity = 0.03 ; from ShoC
+
+![af_gravi]
+cost = 47500
+inv_weight = 0.57 ; 1.14
+radiation_restore_speed = 0.0003444
+additional_inventory_weight	= 8.0
+additional_inventory_weight2 = 8.0
+tier = 2
+![af_gravi_absorbation]
+shock_immunity = 0
+telepatic_immunity = 0
+explosion_immunity = 0
+wound_immunity = 0.05 ; from ShoC
+
+![af_gold_fish]
+cost = 66200
+inv_weight = 0.74 ;1.49
+radiation_restore_speed = 0.0005166
+additional_inventory_weight	= 12.0
+additional_inventory_weight2 = 12.0
+tier = 4
+![af_gold_fish_absorbation]
+strike_immunity = 0
+explosion_immunity = 0
+wound_immunity = 0.09 ; from ShoC
+burn_immunity = -0.09
+
+
+;-- BURN
+![af_cristall]
+cost = 31800
+inv_weight = 0.91 ;2.73
+radiation_restore_speed = 0.0003444
+power_restore_speed = -0.000825 ; from ShoC
+tier = 3
+![af_cristall_absorbation]
+burn_immunity = 0.09
+shock_immunity = 0
+strike_immunity = 0
+fire_wound_immunity = 0
+radiation_immunity = 0.03 ; from ShoC
+
+![af_fireball]
+cost = 46800
+inv_weight = 0.61 ;3.67
+radiation_restore_speed = 0.0005166
+power_restore_speed = -0.00133 ; from ShoC
+![af_fireball_absorbation]
+burn_immunity = 0.16
+shock_immunity = 0
+strike_immunity = 0
+wound_immunity = 0
+radiation_immunity = 0.09 ; from ShoC
+
+
+;-- BLEED RED
+![af_dummy_glassbeads]
+cost = 24800
+inv_weight = 0.57 ;3.43
+radiation_restore_speed = 0.0001722
+bleeding_restore_speed = 0.005
+tier = 2
+![af_dummy_glassbeads_absorbation]
+burn_immunity = 0
+shock_immunity = 0
+fire_wound_immunity = 0.03 ; from ShoC
+
+![af_eye]
+cost = 36900
+inv_weight = 0.52 ;3.12
+radiation_restore_speed = 0.0003444
+bleeding_restore_speed = 0.009
+tier = 3
+![af_eye_absorbation]
+telepatic_immunity = 0
+shock_immunity = 0
+chemical_burn_immunity = 0
+
+![af_fire]
+cost = 46925
+inv_weight = 0.53 ;1.06
+radiation_restore_speed = 0.0005166
+bleeding_restore_speed = 0.016
+power_restore_speed = 0
+tier = 4
+![af_fire_absorbation]
+telepatic_immunity = 0
+strike_immunity = 0
+radiation_immunity = 0
+wound_immunity = 0
+burn_immunity = 0.09
+
+
+;-- SHOCK
+![af_electra_sparkler]
+cost = 21600
+inv_weight = 0.15
+radiation_restore_speed = 0.0001722
+power_restore_speed = 0.0005 ; from ShoC
+tier = 2
+![af_electra_sparkler_absorbation]
+shock_immunity = 0.05
+chemical_burn_immunity = 0
+wound_immunity = 0
+
+![af_electra_flash]
+cost = 48900
+inv_weight = 0.17
+radiation_restore_speed = 0.0005166
+power_restore_speed = 0.00133 ; from ShoC
+tier = 4
+![af_electra_flash_absorbation]
+shock_immunity = 0.16
+telepatic_immunity = 0
+strike_immunity = 0
+fire_wound_immunity = 0
+
+
+;-- POWER RES
+![af_dummy_battery]
+cost = 27200
+inv_weight = 0.36
+radiation_restore_speed = 0.0001722
+power_restore_speed = 0.000825
+tier = 2
+![af_dummy_battery_absorbation]
+burn_immunity = 0
+shock_immunity = 0.03 ; from ShoC
+strike_immunity = 0
+
+![af_dummy_dummy]
+cost = 37200
+inv_weight = 0.37
+radiation_restore_speed = 0.0003444
+power_restore_speed = 0.00133
+tier = 3
+![af_dummy_dummy_absorbation]:af_base_absorbation
+telepatic_immunity = 0
+chemical_burn_immunity = 0
+wound_immunity = 0
+burn_immunity = 0.05 ; from ShoC
+
+![af_ice]
+cost = 51400
+inv_weight = 0.54
+radiation_restore_speed = 0.0005166
+power_restore_speed = 0.002
+tier = 4
+![af_ice_absorbation]
+burn_immunity = 0
+telepatic_immunity = 0
+chemical_burn_immunity = 0
+shock_immunity = -0.09
+
+
+;-- PSY IMM
+![af_cristall_flower]
+cost = 22800
+inv_weight = 0.51 ;5.08
+radiation_restore_speed = 0.0001722
+tier = 2
+![af_cristall_flower_absorbation]
+burn_immunity = 0
+telepatic_immunity = 0.05
+chemical_burn_immunity = 0
+fire_wound_immunity = 0.03 ; from ShoC
+
+![af_electra_moonlight]
+cost = 43600
+inv_weight = 0.19
+radiation_restore_speed = 0.0003444
+power_restore_speed = 0.000825
+tier = 3
+![af_electra_moonlight_absorbation]
+burn_immunity = 0
+telepatic_immunity = 0.16
+shock_immunity = -0.09
+
+
+;-- SPECIAL
+![af_compass]
+cost = 74500
+inv_weight = 0.63 ;3.781
+radiation_restore_speed = 0.0006888
+power_restore_speed = 0.000825
+bleeding_restore_speed = 0
+tier = 5
+![af_compass_absorbation]
+strike_immunity = 0
+wound_immunity = 0
+explosion_immunity = 0
+fire_wound_immunity = 0
+burn_immunity = 0.09
+shock_immunity = 0.09
+telepatic_immunity = 0.09
+chemical_burn_immunity = 0.09
+
+![af_oasis_heart]
+cost = 57200
+inv_weight = 0.69 ;2.794
+radiation_restore_speed = 0.0006888
+health_restore_speed = 0.0002
+power_restore_speed = 0.00133
+bleeding_restore_speed = 0.009
+satiety_restore_speed = 0.00001
+tier = 5
+![af_oasis_heart_absorbation]
+burn_immunity = 0
+shock_immunity = 0
+telepatic_immunity = 0
+chemical_burn_immunity = 0
+
+;--------------------------------------------------
+;-- ZoneExpanded
+;--------------------------------------------------
+![af_black_spray]
+cost = 55320
+inv_weight = 0.9
+radiation_restore_speed = 0.0005166
+telepatic_restore_speed	= 0.00003
+tier = 4
+![af_black_spray_absorbation]
+telepatic_immunity = 0 ;0.09
+chemical_burn_immunity = 0
+strike_immunity = 0.09
+wound_immunity = 0.09
+
+![af_bracelet]
+cost = 37940
+inv_weight = 1.0
+radiation_restore_speed = 0.0003444
+tier = 3
+![af_bracelet_absorbation]
+chemical_burn_immunity = 0.09
+telepatic_immunity = 0.09
+explosion_immunity = 0
+
+![af_death_lamp]
+cost = 71000
+inv_weight = 6.66 ;9.0
+radiation_restore_speed = 0.0005166
+power_restore_speed = -0.00133
+satiety_restore_speed = -0.00002
+tier = 4
+![af_death_lamp_absorbation]
+telepatic_immunity = -0.09
+radiation_immunity = -0.09
+
+![af_empty]
+cost = 42760
+inv_weight = 0.75
+radiation_restore_speed = 0.0003444
+power_restore_speed = -0.000825
+tier = 3
+![af_empty_absorbation]
+shock_immunity = 0
+strike_immunity = 0
+wound_immunity = 0
+explosion_immunity = 0.09
+fire_wound_immunity = 0.09
+
+![af_full_empty]
+cost = 57320
+inv_weight = 1.56 ;6.23
+radiation_restore_speed = 0.0005166
+power_restore_speed = -0.00133
+tier = 4
+![af_full_empty_absorbation]
+telepatic_immunity = 0
+strike_immunity = 0.09
+wound_immunity = 0.09
+explosion_immunity = 0.16
+fire_wound_immunity = 0.16
+
+![af_itcher]
+cost = 18400
+inv_weight = 0.8
+radiation_restore_speed = 0.0001722
+tier = 2
+![af_itcher_absorbation]
+burn_immunity = 0.03
+chemical_burn_immunity = 0
+explosion_immunity = 0.03
+
+![af_lobster_eyes]
+cost = 35640
+inv_weight = 1.25 ;3.75
+radiation_restore_speed = 0.0003444
+tier = 3 ;2
+![af_lobster_eyes_absorbation]
+burn_immunity = 0
+telepatic_immunity = 0.03
+explosion_immunity = 0
+strike_immunity = 0.05
+wound_immunity = 0.05
+
+![af_pin]
+cost = 21100
+inv_weight = 1.0
+radiation_restore_speed = 0.0001722
+tier = 2
+![af_pin_absorbation]
+burn_immunity = 0.03
+telepatic_immunity = 0.03
+chemical_burn_immunity = 0
+
+![af_ring]
+cost = 42220
+inv_weight = 1.1
+radiation_restore_speed = 0.0003444
+power_restore_speed = 0.000825
+tier = 3
+![af_ring_absorbation]
+burn_immunity = -0.05
+shock_immunity = 0.09
+
+![af_sponge]
+cost = 30320
+inv_weight = 0.56 ;2.25
+radiation_restore_speed = -0.0005166
+tier = 3 ;2
+![af_sponge_absorbation]
+burn_immunity = -0.05
+shock_immunity = 0
+explosion_immunity = 0.05
+;chemical_burn_immunity = 0.05
+
+
+;--------------------------------------------------
+;-- Junk
+;--------------------------------------------------
+![af_black] ;-- monolith_shard
+cost = 16200 ;21600
+inv_weight = 1.37
+hit_absorbation_sect = af_black_absorbation
+;telepatic_restore_speed = 0.00001
+tier = 2
+@[af_black_absorbation]:af_base_absorbation
+telepatic_immunity = 0.05
+
+![af_dragon_eye]
+cost = 15600
+inv_weight = 1.16
+hit_absorbation_sect = af_dragon_eye_absorbation
+bleeding_restore_speed = 0.005
+tier = 2
+@[af_dragon_eye_absorbation]:af_base_absorbation
+
+![af_fire_loop]
+cost = 13300 ;17800
+inv_weight = 1.16
+hit_absorbation_sect = af_fire_loop_absorbation
+bleeding_restore_speed = 0.003
+tier = 2
+@[af_fire_loop_absorbation]:af_base_absorbation
+burn_immunity = 0.03
+
+![af_ball]
+cost = 9800
+inv_weight = 0.78
+hit_absorbation_sect = af_ball_absorbation
+tier = 1
+@[af_ball_absorbation]:af_base_absorbation
+strike_immunity = 0.03
+
+![af_fonar]
+cost = 8900 ;17800
+inv_weight = 0.94
+hit_absorbation_sect = af_fonar_absorbation
+tier = 1
+@[af_fonar_absorbation]:af_base_absorbation
+radiation_immunity = 0.03
+
+![af_tapeworm]
+cost = 9500 ;12700
+inv_weight = 0.83
+hit_absorbation_sect = af_tapeworm_absorbation
+tier = 1
+@[af_tapeworm_absorbation]:af_base_absorbation
+shock_immunity = 0.03
+
+![af_moh]
+cost = 6300
+inv_weight = 0.42
+hit_absorbation_sect = af_moh_absorbation
+radiation_restore_speed = -0.0001722
+tier = 1
+@[af_moh_absorbation]:af_base_absorbation
+
+![af_serofim]
+cost = 9800
+inv_weight = 0.6
+hit_absorbation_sect = af_serofim_absorbation
+tier = 1
+@[af_serofim_absorbation]:af_base_absorbation
+shock_immunity = 0.03
+
+![af_elektron]
+cost = 10350 ;20700
+inv_weight = 1.18 ;5.9
+hit_absorbation_sect = af_elektron_absorbation
+power_restore_speed = 0.0005
+tier = 1
+@[af_elektron_absorbation]:af_base_absorbation
+
+![af_kogot]
+cost = 7400
+inv_weight = 0.64
+hit_absorbation_sect = af_kogot_absorbation
+tier = 1
+@[af_kogot_absorbation]:af_base_absorbation
+wound_immunity = 0.03
+
+![af_generator]
+cost = 15500 ;20700
+inv_weight = 1.01 ;4.07
+hit_absorbation_sect = af_generator_absorbation
+power_restore_speed = 0.0005
+tier = 2
+@[af_generator_absorbation]:af_base_absorbation
+shock_immunity = 0.03
+
+![af_black_angel]
+cost = 20000 ;26700
+inv_weight = 1.28 ;3.85
+hit_absorbation_sect = af_black_angel_absorbation
+tier = 2
+@[af_black_angel_absorbation]:af_base_absorbation
+burn_immunity = 0.05
+
+![af_grapes]
+cost = 18700
+inv_weight = 1.19 ;4.78
+hit_absorbation_sect = af_grapes_absorbation
+tier = 2
+@[af_grapes_absorbation]:af_base_absorbation
+strike_immunity = 0.05
+
+![af_skull_miser]
+cost = 7800
+inv_weight = 0.32
+hit_absorbation_sect = af_skull_miser_absorbation
+tier = 1
+@[af_skull_miser_absorbation]:af_base_absorbation
+chemical_burn_immunity = 0.03
+
+![af_star_phantom]
+cost = 19000
+inv_weight = 1.02 ;4.09
+hit_absorbation_sect = af_star_phantom_absorbation
+telepatic_restore_speed = 0.00001
+tier = 2
+@[af_star_phantom_absorbation]:af_base_absorbation
+telepatic_immunity = 0.03
+
+![af_medallion]
+cost = 8960 ;26900
+inv_weight = 1.48 ;2.96
+hit_absorbation_sect = af_medallion_absorbation
+tier = 1
+@[af_medallion_absorbation]:af_base_absorbation
+explosion_immunity = 0.03
+;chemical_burn_immunity = 0.03
+
+![af_peas]
+cost = 8700
+inv_weight = 0.8
+hit_absorbation_sect = af_peas_absorbation
+tier = 1
+@[af_peas_absorbation]:af_base_absorbation
+radiation_immunity = 0.03
+
+![af_kislushka]
+cost = 7890
+inv_weight = 1.17
+hit_absorbation_sect = af_kislushka_absorbation
+tier = 1
+@[af_kislushka_absorbation]:af_base_absorbation
+chemical_burn_immunity = 0.03
+
+![af_zhelch]
+cost = 8350 ;16700
+inv_weight = 0.4
+hit_absorbation_sect = af_zhelch_absorbation
+tier = 1
+@[af_zhelch_absorbation]:af_base_absorbation
+burn_immunity = 0.03
+
+![af_sandstone]
+cost = 9900 ;19800
+inv_weight = 1.11 ;2.22
+hit_absorbation_sect = af_sandstone_absorbation
+tier = 1
+@[af_sandstone_absorbation]:af_base_absorbation
+strike_immunity = 0.03
+
+![af_fountain]
+cost = 8650 ;17300
+inv_weight = 1.32
+hit_absorbation_sect = af_fountain_absorbation
+radiation_restore_speed = -0.0001722
+tier = 1
+@[af_fountain_absorbation]:af_base_absorbation
+
+![af_spaika]
+cost = 14400 ;19200
+inv_weight = 0.74 ;1.498
+hit_absorbation_sect = af_spaika_absorbation
+tier = 2
+@[af_spaika_absorbation]:af_base_absorbation
+shock_immunity = 0.05
+
+![af_signet]
+cost = 11800
+inv_weight = 0.6
+hit_absorbation_sect = af_signet_absorbation
+tier = 1
+@[af_signet_absorbation]:af_base_absorbation
+fire_wound_immunity = 0.03
+
+![af_repei]
+cost = 15800 ;10560
+inv_weight = 0.3
+hit_absorbation_sect = af_repei_absorbation
+bleeding_restore_speed = 0.003
+tier = 2
+@[af_repei_absorbation]:af_base_absorbation
+wound_immunity = 0.03
+
+![af_bat]
+cost = 30300
+inv_weight = 1.13 ;2.271
+hit_absorbation_sect = af_bat_absorbation
+tier = 3 ;2
+@[af_bat_absorbation]:af_base_absorbation
+telepatic_immunity = 0.05
+burn_immunity = 0.05
+
+![af_sun]
+cost = 16350 ;21800
+inv_weight = 1.16 ;3.49
+hit_absorbation_sect = af_sun_absorbation
+tier = 2
+@[af_sun_absorbation]:af_base_absorbation
+burn_immunity = 0.03
+radiation_immunity = 0.03
+
+![af_ear]
+cost = 16750 ;6700
+inv_weight = 0.578
+hit_absorbation_sect = af_ear_absorbation
+health_restore_speed = 0.0001
+tier = 2
+@[af_ear_absorbation]:af_base_absorbation
+
+![af_chelust]
+cost = 11200 ;22400
+inv_weight = 1.14 ;5.732
+hit_absorbation_sect = af_chelust_absorbation
+tier = 1 ;2
+@[af_chelust_absorbation]:af_base_absorbation
+strike_immunity = 0.03
+
+![af_atom]
+cost = 9800
+inv_weight = 0.659
+hit_absorbation_sect = af_atom_absorbation
+tier = 1
+@[af_atom_absorbation]:af_base_absorbation
+burn_immunity = 0.03
+
+![af_lighthouse]
+cost = 16300 ;24500
+inv_weight = 0.87 ;1.746
+hit_absorbation_sect = af_lighthouse_absorbation
+tier = 2
+@[af_lighthouse_absorbation]:af_base_absorbation
+radiation_immunity = 0.03
+shock_immunity = 0.03
+
+![af_cell]
+cost = 17400 ;23200
+inv_weight = 1.814
+hit_absorbation_sect = af_cell_absorbation
+tier = 2
+@[af_cell_absorbation]:af_base_absorbation
+strike_immunity = 0.03
+wound_immunity = 0.03
+
+![af_cocoon]
+cost = 8700 ;17400
+inv_weight = 1.03
+hit_absorbation_sect = af_cocoon_absorbation
+tier = 1
+@[af_cocoon_absorbation]:af_base_absorbation
+wound_immunity = 0.03
+
+
+;--------------------------------------------------
+;-- Non-CoP Special
+;--------------------------------------------------
+![af_misery_bread]
+cost = 9000
+inv_weight = 0.3
+radiation_restore_speed = 0.0003444
+
+![af_monolith]
+cost = 59850
+inv_weight = 0.95
+tier = 5
+![af_monolith_absorbation]
+burn_immunity = 0.09
+shock_immunity = 0.09
+telepatic_immunity = 0.09
+chemical_burn_immunity = 0.09
+strike_immunity = -0.05
+wound_immunity = -0.05
+explosion_immunity = -0.05
+fire_wound_immunity = -0.05
+
+![monolith_shard]
+cost = 64800 ;21600
+inv_weight = 0.69 ;1.37
+hit_absorbation_sect = monolith_shard_absorbation
+telepatic_restore_speed = -0.00003
+tier = 5
+@[monolith_shard_absorbation]:af_base_absorbation
+telepatic_immunity = -0.16
+strike_immunity = 0.09
+wound_immunity = 0.09
+explosion_immunity = 0.09
+fire_wound_immunity = 0.09

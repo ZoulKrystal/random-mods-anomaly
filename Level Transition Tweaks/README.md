@@ -1,0 +1,1 @@
+Requires TheMrDemonized Extra Level Transitions: https://www.moddb.com/mods/stalker-anomaly/addons/extra-cordon-darkscape-transition/

@@ -1,3 +1,5 @@
+-- Rework this shit code please
+
 local ini_parts   = itms_manager.ini_parts
 get_config = arti_outfits_mcm.get_config
 gc = game.translate_string
@@ -313,6 +315,7 @@ function update_immunities()
 end
 
 local dtype = {
+    [hit.light_burn]    = "burn",
 	[hit.burn]          = "burn",
 	[hit.strike]        = "strike",
 	[hit.shock]         = "shock",

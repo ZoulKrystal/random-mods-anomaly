@@ -1,0 +1,49 @@
+function on_game_start()
+    RegisterScriptCallback("on_specific_character_init", function(character_id, data)
+        --if character_id == "bar_visitors_barman_stalker_trader" then  
+        --    data.community = [[stalker]]
+        --end
+        if character_id == "bodyguard_duty_medic_bar_general" then  
+            data.community = [[dolg]]
+        end
+        if character_id == "bar_arena_manager" then  
+            data.community = [[stalker]]
+        end
+        --if character_id == "esc_2_12_stalker_trader" then  
+        --    data.community = [[stalker]]
+        --end
+        if character_id == "esc_main_base_trader_mlr" then  
+            data.community = [[stalker]]
+        end
+        if character_id == "hunter_gar_trader" then  
+            data.community = [[stalker]]
+        end
+        if character_id == "baraholka_trader" then  
+            data.community = [[stalker]]
+        end
+        if character_id == "baraholka_trader_night" then  
+            data.community = [[stalker]]
+        end
+        if character_id == "jup_a6_stalker_barmen" then  
+            data.community = [[stalker]]
+        end
+        if character_id == "mar_smart_terrain_base_doctor" then  
+            data.community = [[csky]]
+        end
+        if character_id == "mar_smart_terrain_doc_doctor" then  
+            data.community = [[stalker]]
+        end
+        --if character_id == "red_forester_tech" then  
+        --    data.community = [[stalker]]
+        --end
+        if character_id == "zat_b30_owl_stalker_trader" then  
+            data.community = [[stalker]]
+        end
+        if character_id == "esc_2_12_stalker_nimble" then  
+            data.community = [[stalker]]
+        end
+        if character_id == "zat_a2_stalker_nimble" then  
+            data.community = [[stalker]]
+        end
+    end)
+end

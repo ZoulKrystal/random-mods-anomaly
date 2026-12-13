@@ -1,0 +1,36 @@
+<w>
+    <file name="ui\ui_psy_regen_icon">
+        <texture id="ui_am_prop_telepatic" 	        x="0" y="0" width="19" height="19" />
+        <texture id="ui_am_prop_telepatic_negative" x="19" y="0" width="19" height="19" />
+    </file>
+
+    <file name="ui\ui_dii_psy_regen">
+        <texture id="ui_buffdebuff_icon_psy_regen"		x="0" y="0" width="12" height="13" />
+    </file>
+
+    <file name="ui\ui_transmutation_recipe">
+        <texture id="encyclopedia__notes_recipe_transmutation_basic_chemi_image"		x="0" y="0" width="1" height="1" />	
+        <texture id="encyclopedia__notes_recipe_transmutation_advanced_chemi_image"		x="0" y="0" width="1" height="1" />
+        <texture id="encyclopedia__notes_recipe_transmutation_expert_chemi_image"		x="0" y="0" width="1" height="1" />
+		
+        <texture id="encyclopedia__notes_recipe_transmutation_basic_electra_image"		x="0" y="0" width="1" height="1" />
+        <texture id="encyclopedia__notes_recipe_transmutation_advanced_electra_image"	x="0" y="0" width="1" height="1" />
+        <texture id="encyclopedia__notes_recipe_transmutation_expert_electra_image"		x="0" y="0" width="1" height="1" />
+		
+        <texture id="encyclopedia__notes_recipe_transmutation_basic_fire_image"			x="0" y="0" width="1" height="1" />
+        <texture id="encyclopedia__notes_recipe_transmutation_advanced_fire_image"		x="0" y="0" width="1" height="1" />
+        <texture id="encyclopedia__notes_recipe_transmutation_expert_fire_image"		x="0" y="0" width="1" height="1" />
+		
+        <texture id="encyclopedia__notes_recipe_transmutation_basic_gravi_image"		x="0" y="0" width="1" height="1" />
+        <texture id="encyclopedia__notes_recipe_transmutation_advanced_gravi_image"		x="0" y="0" width="1" height="1" />
+        <texture id="encyclopedia__notes_recipe_transmutation_expert_gravi_image"		x="0" y="0" width="1" height="1" />
+		
+        <texture id="encyclopedia__notes_recipe_transmutation_hides_all_image"			x="0" y="0" width="1" height="1" />
+        <texture id="encyclopedia__notes_recipe_transmutation_death_bound_image"		x="0" y="0" width="1" height="1" />
+        <texture id="encyclopedia__notes_recipe_transmutation_pain_train_image"			x="0" y="0" width="1" height="1" />
+        <texture id="encyclopedia__notes_recipe_transmutation_hope_heart_image"			x="0" y="0" width="1" height="1" />
+        <texture id="encyclopedia__notes_recipe_transmutation_compass_guide_image"		x="0" y="0" width="1" height="1" />
+		
+		<texture id="encyclopedia__notes_transmutator_image"							x="0" y="0" width="1" height="1" />
+    </file>
+</w>

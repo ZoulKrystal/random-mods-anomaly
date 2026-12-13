@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<string_table>
+	<string id="ui_mcm_menu_device_tweaks">
+		<text>Devices Tweaks</text>
+	</string>
+	<string id="ui_mcm_device_tweaks_title">
+		<text>Devices Tweaks</text>
+	</string>
+	<string id="ui_mcm_device_tweaks_slot_only">
+		<text>Stop dosimeter/anomaly detector sounds from inventory</text>
+	</string>
+	<string id="ui_mcm_device_tweaks_geiger_key">
+		<text>Enable dosimeter key</text>
+	</string>
+</string_table>

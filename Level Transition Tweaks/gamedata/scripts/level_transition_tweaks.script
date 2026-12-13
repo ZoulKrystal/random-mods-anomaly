@@ -1,0 +1,138 @@
+-- deleted cit/mil mil/cit routes so it doesnt crash when reading anomaly maps
+-- discovery of custom routes could be added into extra level transitions
+-- but im lazy bleh
+
+txr_routes.routes = {
+	["aes1"] = { 
+		["sar"] = {"aes_space_restrictor_to_sarcofag"}, 
+		["pri"] = {"aes_space_restrictor_to_pripyat"}, 
+		["zat"] = {"aes_space_restrictor_to_zaton"}, 
+		["aes2"] = {"aes_space_restrictor_to_aes2"} 
+	},
+	["aes2"] = { 
+		["gen"] = {"aes2_space_restrictor_to_gen"}, 
+		["aes1"] = {"aes2_space_restrictor_to_aes1"}, 
+		["s_lab"] = {"aes2_space_restrictor_to_secret_lab"}, 
+		["kat"] = {"aes2_space_restrictor_to_hospital"} 
+	},
+	["agr"] = { 
+		["mar"] = {"agr_space_restrictor_to_marsh_1"}, 
+		["yan"] = {"agr_space_restrictor_to_yantar_1"}, 
+		["gar"] = {"agr_space_restrictor_to_garbage_1","agr_space_restrictor_to_garbage_2"}, 
+		["agr_u"] = {"agr_space_restrictor_to_agr_ug_1","agr_space_restrictor_to_agr_ug_2","agr_space_restrictor_to_agr_ug_3","agr_space_restrictor_to_agr_ug_4","agr_space_restrictor_to_agr_ug_5","agr_space_restrictor_to_agr_ug_6"} 
+	},
+	["bar"] = { 
+		["gar"] = {"bar_space_restrictor_to_garbage_01"}, 
+		["mil"] = {"bar_space_restrictor_to_military_01"}, 
+		["ros"] = {"bar_space_restrictor_to_rostok_01"}, 
+		["trc"] = {"bar_space_restrictor_to_tc"} 
+	},
+	["cit"] = { 
+		["yan"] = {"cit_space_restrictor_to_yantar"}, 
+		["lim"] = {"cit_space_restrictor_to_limansk"} 
+	},
+	["dsc"] = { 
+		["val"] = {"ds_space_restrictor_to_darkvalley"}, 
+		["esc"] = {"ds_space_restrictor_to_escape"} 
+	},
+	["esc"] = { 
+		["pol"] = {"esc_space_restrictor_to_pole_1"}, 
+		["mar"] = {"esc_space_restrictor_to_marsh_1","esc_space_restrictor_to_marsh_2"}, 
+		["gar"] = {"esc_space_restrictor_to_garbage_1","esc_space_restrictor_to_garbage_2"}, 
+		["dsc"] = {"esc_space_restrictor_to_darkscape_1"} 
+	},
+	["gar"] = { 
+		["esc"] = {"gar_space_restrictor_to_escape_1","gar_space_restrictor_to_escape_2"}, 
+		["val"] = {"gar_space_restrictor_to_darkvalley_1","gar_space_restrictor_to_darkvalley_2"}, 
+		["agr"] = {"gar_space_restrictor_to_agroprom_1","gar_space_restrictor_to_agroprom_2"}, 
+		["bar"] = {"gar_space_restrictor_to_bar_1"}, 
+		["ros"] = {"gar_space_restrictor_to_rostok_1"} 
+	},
+	["gen"] = { 
+		["aes2"] = {"gen_space_restrictor_to_aes2"}, 
+		["w_lab"] = {"gen_space_restrictor_to_warlab"} 
+	},
+	["jup"] = { 
+		["red"] = {"jupiter_space_restrictor_to_red_forest"}, 
+		["pri"] = {"jupiter_space_restrictor_to_soc_pripyat"}, 
+		["zat"] = {"jup_space_restrictor_to_zaton"}, 
+		["jup_u"] = {"jupiter_space_restrictor_to_jupiter_ug"} 
+	},
+	["jup_u"] = { 
+		["jup"] = {"jupiter_ug_space_restrictor_to_jupiter"} 
+	},
+	["kat"] = { 
+		["lim"] = {"katacomb_space_restrictor_to_limansk"}, 
+		["aes2"] = {"katacomb_space_restrictor_to_aes_1"} 
+	},
+	["lim"] = { 
+		["kat"] = {"lim_space_restrictor_to_hospital"}, 
+		["cit"] = {"lim_space_restrictor_to_dead_city"}, 
+		["red"] = {"lim_space_restrictor_to_red_forest"} 
+	},
+	["mar"] = { 
+		["agr"] = {"mar_space_restrictor_to_agroprom_1"}, 
+		["esc"] = {"mar_space_restrictor_to_escape_1","mar_space_restrictor_to_escape_2"}, 
+		["mar_h"] = {"mar_teleport_from_base_to_west"}
+	},
+	["mil"] = { 
+		["red"] = {"mil_space_restrictor_to_red_1"}, 
+		["bar"] = {"mil_space_restrictor_to_bar_1"}, 
+		["rad"] = {"mil_space_restrictor_to_radar_1"}, 
+		["trc"] = {"mil_space_restrictor_to_tc"} 
+	},
+	["out"] = { 
+		["pri"] = {"cop_pripyat_space_restrictor_to_soc_pripyat"}, 
+		["jup_u"] = {"pri_space_restrictor_to_jup_ug"}, 
+		["x8"] = {"pri_space_restrictor_to_labx8"} 
+	},
+	["pol"] = { 
+		["esc"] = {"pol_space_restrictor_to_escape_1"}, 
+		["val"] = {"pol_space_restrictor_to_val_1"}, 
+	},
+	["pri"] = { 
+		["out"] = {"pri_space_restrictor_to_cop_pripyat"}, 
+		["jup"] = {"pri_space_restrictor_to_jupiter"}, 
+		["rad"] = {"pri_space_restrictor_to_radar"}, 
+		["aes1"] = {"pri_space_restrictor_to_stancia"} 
+	},
+	["rad"] = { 
+		["pri"] = {"rad_space_restrictor_to_pripyat_01"}, 
+		["mil"] = {"rad_space_restrictor_to_military_01"}, 
+		["red"] = {"rad_space_restrictor_to_red_forest"}, 
+		["x19"] = {"rad_space_restrictor_to_bunker"} 
+	},
+	["red"] = { 
+		["mil"] = {"red_space_restrictor_to_military_1"}, 
+		["rad"] = {"red_space_restrictor_to_radar_1"}, 
+		["lim"] = {"red_space_restrictor_to_limansk"}, 
+		["jup"] = {"red_space_restricor_to_jupiter"} 
+	},
+	["ros"] = { 
+		["gar"] = {"ros_space_restrictor_to_garbage_1"}, 
+		["yan"] = {"ros_space_restrictor_to_yantar_1"}, 
+		["bar"] = {"ros_space_restrictor_to_bar_1"} 
+	},
+	["trc"] = { 
+		["bar"] = {"tc_space_restrictor_to_bar"}, 
+		["val"] = {"tc_space_restrictor_to_darkvalley"}, 
+		["mil"] = {"tc_space_restrictor_to_military_1", "tc_space_restrictor_to_military_2", "tc_space_restrictor_to_military_3"} 
+	},
+	["val"] = { 
+		["pol"] = {"val_space_restrictor_to_pole_1"}, 
+		["trc"] = {"val_space_restrictor_to_tc"} , 
+		["dsc"] = {"val_space_restrictor_to_darkscape"} , 
+		["gar"] = {"val_space_restrictor_to_garbage_1", "val_space_restrictor_to_garbage_2"},
+		["x18"] = {"val_space_restrictor_to_labx18"} 
+	},
+	["yan"] = { 
+		["ros"] = {"yan_space_restrictor_to_rostok_1"}, 
+		["agr"] = {"yan_space_restrictor_to_agroprom_1"}, 
+		["cit"] = {"yan_space_restrictor_to_dead_city_1"}, 
+		["x16"] = {"yan_space_restrictor_to_x16"} 
+	},
+	["zat"] = { 
+		["aes1"] = {"zaton_space_restrictor_to_stancia_1"}, 
+		["jup"] = {"zaton_space_restrictor_to_jupiter"}
+	}
+}

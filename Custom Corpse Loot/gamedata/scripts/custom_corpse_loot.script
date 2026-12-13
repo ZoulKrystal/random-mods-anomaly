@@ -1,0 +1,59 @@
+local custom_ini
+local custom_ini_secs
+local diff = game_difficulties.get_eco_factor("loots") or 1
+
+local debug = false
+
+function print_dbg(text, ...)
+	if debug then
+		printf( " %s |  " ..text ,time_global(), ...)
+	end
+	return nil
+end
+
+CreateReleaseItem = death_manager.create_release_item
+function death_manager.create_release_item(npc)
+    print_dbg("Interdicted death manager")
+    CreateReleaseItem(npc)
+    spawn_stalker_loot(npc)
+end
+
+function spawn_stalker_loot(npc)
+    sec = npc:section()
+    print_dbg(npc:section())
+    -- collect items
+    if custom_ini_secs[sec] then
+        local n = custom_ini:line_count(sec)
+        for i=0,n-1 do
+            local result, id, value	= custom_ini:r_line_ex(sec,i,"","")
+            --print_dbg("item = %s, chance = %s", id, value)
+            local item
+            if (string.match(id, ",")) then
+                local items = str_explode(id,",")
+                item = items[math.floor(math.random(1, #items))]
+                --print_dbg("pick = %s", item)
+            else
+                item = id
+            end
+            if not ini_sys:section_exist(item) then
+                print_dbg("invalid item = %s", item)
+            elseif not tonumber(value) or math.random() <= tonumber(value) then
+                print_dbg("spawning item = %s", item)
+                local max_uses = ini_sys:r_float_ex(item,"max_uses")
+                local condition = ini_sys:r_bool_ex(item,"use_condition")
+                if max_uses then
+                    alife_create_item(item, npc, {uses = math.ceil(math.random(1, max_uses * diff * 0.5))})
+                elseif condition then
+                    alife_create_item(item, npc, {cond = math.random(30,70)*0.01})
+                else
+                    alife_create_item(item, npc)
+                end
+            end
+        end
+    end
+end
+
+function on_game_start()
+    custom_ini = ini_file_ex("items\\settings\\corpse_loot.ltx")
+    custom_ini_secs = custom_ini:get_sections(true)
+end

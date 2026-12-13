@@ -1,0 +1,49 @@
+; Yantar <-> Dead City
+[lc_yantar_east_dead_city_east]:lc_extra_level_transition_base
+lc_extra_level_transition = true 								; mandatory field
+story_id = lc_yantar_east_dead_city_east			; story_id, without it the item wont be added              
+pos = 171.7,1.9,87.5			                                    ; position of item                                      
+gvid = 2213			                        					; Gvid of item                                   
+spot = level_changer_up			                            ; texture to use for spot on the map                      
+hint = space_restrictor_to_deadcity_desc			        ; string id for hint description, defined in xml files   
+to_pos = 165.1,-2.6,-49.3			                            ; position where to teleport actor                
+to_gvid = 2390                    					 			; Gvid where to teleport actor
+dir = 0,1.3,0								;; actor facing
+trigger_radius = 1.2 						;; Radius to trigger transition (default is 6)
+
+[lc_dead_city_east_yantar_east]:lc_extra_level_transition_base
+lc_extra_level_transition = true 								; mandatory field
+story_id = lc_dead_city_east_yantar_east			; story_id, without it the item wont be added              
+pos = 171.6,-2.6,-50.2			                                    ; position of item                                      
+gvid = 2390			                        					; Gvid of item                                   
+spot = level_changer_down			                            ; texture to use for spot on the map                      
+hint = space_restrictor_to_yantar_desc			        ; string id for hint description, defined in xml files   
+to_pos = 170.3,1.8,86.7			                            ; position where to teleport actor                
+to_gvid = 2213                    					 			; Gvid where to teleport actor
+dir = 0,2.05,0								;; actor facing
+trigger_radius = 3 						;; Radius to trigger transition (default is 6)
+
+; Army Whorehouses <-> Dead City
+[lc_military_west_dead_city_east]:lc_extra_level_transition_base
+lc_extra_level_transition = true 								; mandatory field
+story_id = lc_military_west_dead_city_east			; story_id, without it the item wont be added              
+pos = -427.8,-13.1,376.3			                                    ; position of item                                      
+gvid = 1966			                        					; Gvid of item                                   
+spot = level_changer_left			                            ; texture to use for spot on the map                      
+hint = space_restrictor_to_deadcity_desc			        ; string id for hint description, defined in xml files   
+to_pos = 169.6,2.9,2.2			                            ; position where to teleport actor                
+to_gvid = 2327                    					 			; Gvid where to teleport actor
+dir = 0,1.5,0								;; actor facing
+trigger_radius = 7.25 						;; Radius to trigger transition (default is 6)
+
+[lc_dead_city_east_military_west]:lc_extra_level_transition_base
+lc_extra_level_transition = true 								; mandatory field
+story_id = lc_dead_city_east_military_west			; story_id, without it the item wont be added              
+pos = 178.6,3.0,3.4		                                    ; position of item                                      
+gvid = 2327			                        					; Gvid of item                                   
+spot = level_changer_right			                            ; texture to use for spot on the map                      
+hint = space_restrictor_to_military_desc			        ; string id for hint description, defined in xml files   
+to_pos = -423.9,-13.3,383.1			                            ; position where to teleport actor                
+to_gvid = 1966                    					 			; Gvid where to teleport actor
+dir = 0,-0.7,0								;; actor facing
+; trigger_radius = 1.2 						;; Radius to trigger transition (default is 6)

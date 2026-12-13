@@ -1,0 +1,9 @@
+local drx_da_ini = ini_file_ex("items\\settings\\artefacts_anomaly.ltx")
+local drx_da_secs = drx_da_ini:get_sections(true)
+for k,v in pairs(drx_da_secs) do
+	sec = k
+	for k,v in pairs(drx_da_ini:collect_section(sec)) do
+		drx_da_main_artefacts.anomaly_type_to_artefacts[sec] = drx_da_main_artefacts.anomaly_type_to_artefacts[sec] or {}
+		drx_da_main_artefacts.anomaly_type_to_artefacts[sec][k] = true
+	end
+end
