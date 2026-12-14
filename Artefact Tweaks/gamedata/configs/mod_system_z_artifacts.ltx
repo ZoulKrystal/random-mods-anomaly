@@ -127,7 +127,7 @@ inv_weight = 0.57 ; 1.14
 radiation_restore_speed = 0.0003444
 additional_inventory_weight	= 8.0
 additional_inventory_weight2 = 8.0
-tier = 2
+tier = 3
 ![af_gravi_absorbation]
 shock_immunity = 0
 telepatic_immunity = 0
@@ -167,6 +167,7 @@ cost = 46800
 inv_weight = 0.61 ;3.67
 radiation_restore_speed = 0.0005166
 power_restore_speed = -0.00133 ; from ShoC
+tier = 4
 ![af_fireball_absorbation]
 burn_immunity = 0.16
 shock_immunity = 0
@@ -389,10 +390,10 @@ power_restore_speed = -0.00133
 tier = 4
 ![af_full_empty_absorbation]
 telepatic_immunity = 0
-strike_immunity = 0.09
+strike_immunity = 0.16
 wound_immunity = 0.09
 explosion_immunity = 0.16
-fire_wound_immunity = 0.16
+fire_wound_immunity = 0.09
 
 ![af_itcher]
 cost = 18400
@@ -408,10 +409,11 @@ explosion_immunity = 0.03
 cost = 35640
 inv_weight = 1.25 ;3.75
 radiation_restore_speed = 0.0003444
+telepatic_restore_speed	= 0.00002
 tier = 3 ;2
 ![af_lobster_eyes_absorbation]
 burn_immunity = 0
-telepatic_immunity = 0.03
+telepatic_immunity = 0 ;0.03
 explosion_immunity = 0
 strike_immunity = 0.05
 wound_immunity = 0.05
@@ -494,15 +496,15 @@ tier = 1
 radiation_immunity = 0.03
 
 ![af_tapeworm]
-cost = 9500 ;12700
+cost = 12700
 inv_weight = 0.83
 hit_absorbation_sect = af_tapeworm_absorbation
-tier = 1
+tier = 2
 @[af_tapeworm_absorbation]:af_base_absorbation
-shock_immunity = 0.03
+shock_immunity = 0.05
 
 ![af_moh]
-cost = 6300
+cost = 9400 ;6300
 inv_weight = 0.42
 hit_absorbation_sect = af_moh_absorbation
 radiation_restore_speed = -0.0001722
@@ -614,7 +616,7 @@ inv_weight = 1.11 ;2.22
 hit_absorbation_sect = af_sandstone_absorbation
 tier = 1
 @[af_sandstone_absorbation]:af_base_absorbation
-strike_immunity = 0.03
+fire_wound_immunity = 0.03
 
 ![af_fountain]
 cost = 8650 ;17300
@@ -630,7 +632,7 @@ inv_weight = 0.74 ;1.498
 hit_absorbation_sect = af_spaika_absorbation
 tier = 2
 @[af_spaika_absorbation]:af_base_absorbation
-shock_immunity = 0.05
+wound_immunity = 0.05
 
 ![af_signet]
 cost = 11800

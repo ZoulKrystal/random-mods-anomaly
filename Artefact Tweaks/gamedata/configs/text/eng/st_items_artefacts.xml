@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!-- Artefacts (Call of Pripyat) -->
+<string_table>
+	<string id="st_af_baloon_descr">
+		<text>A compound of several hollow organic formations, this artefact emits a gaseous substance that can neutralize radioactive particles inside the body without harming it. Because of its effectiveness, this artefact is in great demand.</text>
+	</string>
+	<string id="st_af_baloon_name">
+		<text>Bubble</text>
+	</string>
+	<string id="st_af_blood_descr">
+		<text>A reddish formation of compressed and fossilized plants, soil and animal debris. Can partially neutralize chemical poisons.</text>
+	</string>
+	<string id="st_af_blood_name">
+		<text>Stone Blood</text>
+	</string>
+	<string id="st_af_cristall_descr">
+		<text>This artefact is formed in anomalous zones with intense thermal activity. Actively consumes excessive heat, remaining cool to the touch throughout.</text>
+	</string>
+	<string id="st_af_cristall_flower_descr">
+		<text>This artefact is made up of a granite-like stone deformed by an extreme gravitational force, resulting in a crystallized formation that has not been explained by science to date. Can provide moderate protection against psy-emissions and is radioactive.</text>
+	</string>
+	<string id="st_af_cristall_flower_name">
+		<text>Stone Flower</text>
+	</string>
+	<string id="st_af_cristall_name">
+		<text>Crystal</text>
+	</string>
+	<string id="st_af_dummy_battery_descr">
+		<text>The composition of this artefact includes electrostatic elements, but scientists have yet to identify the exact physical conditions required for its formation. The artefact is popular in the Zone and valued by its residents and visitors for its energizing properties, although it can tire the body out through prolonged use.</text>
+	</string>
+	<string id="st_af_dummy_battery_name">
+		<text>Battery</text>
+	</string>
+	<string id="st_af_dummy_dummy_descr">
+		<text>This artefact used to be considered trash, devoid of any useful properties. However, scientists recently discovered that if kept in constant contact with the body, it has an excellent stimulating effect on the nervous system.</text>
+	</string>
+	<string id="st_af_dummy_dummy_name">
+		<text>Shell</text>
+	</string>
+	<string id="st_af_dummy_glassbeads_descr">
+		<text>Much about this artefact remains a complete mystery to scientists. At the same time, it is known for certain that emissions produced by pulses in its thicker sections force blood in open wounds to clot quicker, forming a protective scab. One of the most noticeable effects of this artefact is the increased speed of wound healing.</text>
+	</string>
+	<string id="st_af_dummy_glassbeads_name">
+		<text>Mama's Beads</text>
+	</string>
+	<string id="st_af_electra_flash_descr">
+		<text>This electrostatic artefact is a powerful absorbent of electricity, which it later discharges. Flash is capable of protecting its bearer from electric shocks of up to 5,000 volts.</text>
+	</string>
+	<string id="st_af_electra_flash_name">
+		<text>Flash</text>
+	</string>
+	<string id="st_af_electra_moonlight_descr">
+		<text>This unique electrostatic artefact can resonate under the influence of psy-waves. Stalkers have learned to fine-tune the artefact so that it resonates in opposite phase to the main source of emissions, thus fully or significantly neutralizing their effects.</text>
+	</string>
+	<string id="st_af_electra_moonlight_name">
+		<text>Moonlight</text>
+	</string>
+	<string id="st_af_electra_sparkler_descr">
+		<text>A bright representative of the electrostatic family of artefacts, this artefact can smooth fluctuations in electric field density.</text>
+	</string>
+	<string id="st_af_electra_sparkler_name">
+		<text>Sparkler</text>
+	</string>
+	<string id="st_af_eye_descr">
+		<text>This artefact, which resembles the human eye, considerably increases the body's metabolism, helping wounds heal quicker. Experienced stalkers say that the Eye also brings luck. </text>
+	</string>
+	<string id="st_af_eye_name">
+		<text>Eye</text>
+	</string>
+	<string id="st_af_fire_descr">
+		<text>This artefact forms in areas of high thermal activity. Produces powerful infrared emissions, which intensify metabolic processes, healing wounds before its bearer's very eyes. As this artefact is very rare, it is extremely valuable.</text>
+	</string>
+	<string id="st_af_fire_name">
+		<text>Flame</text>
+	</string>
+	<string id="st_af_fireball_descr">
+		<text>Even though Fireball is a thermal artefact, it can be handled without fear of being burned. This artefact is valued for its ability to maintain a temperature of 75 degrees Fahrenheit within a small radius, virtually regardless of its surroundings.</text>
+	</string>
+	<string id="st_af_fireball_name">
+		<text>Fireball</text>
+	</string>
+	<string id="st_af_fuzz_kolobok_descr">
+		<text>A relatively rare artefact which forms in areas contaminated with chemicals, Kolobok is highly valued for its ability to heal wounds of any kind in mere minutes. For unknown reasons, scientists are spreading rumors among stalkers that the artefact interacts with the bearer's genetic code.</text>
+	</string>
+	<string id="st_af_fuzz_kolobok_name">
+		<text>Kolobok</text>
+	</string>
+	<string id="st_af_glass_name">
+		<text>Firefly</text>
+	</string>
+	<string id="st_af_glass_descr">
+		<text>Firefly interacts with fields unknown to science, considerably speeding up regeneration of tissue and organs in living beings, as well as normalizing metabolic processes. This artefact can literally get a badly wounded stalker back on his feet in seconds. Unfortunately, Firefly is extremely rare.</text>
+	</string>
+	<string id="st_af_gold_fish_descr">
+		<text>The result of an interaction between a large number of gravitational fields, Goldfish produces its own powerful internally directed gravitational field, which renders items within its range almost weightless. This artefact is most effective for reducing carried weight, which explains why it is always in great demand.</text>
+	</string>
+	<string id="st_af_gold_fish_name">
+		<text>Goldfish</text>
+	</string>
+	<string id="st_af_gravi_descr">
+		<text>Gravi is formed from metallic substances exposed to prolonged gravitation. This makes it capable of sustaining an antigravitational field, and many stalkers use it to reduce the weight of their backpacks.</text>
+	</string>
+	<string id="st_af_gravi_name">
+		<text>Gravi</text>
+	</string>
+	<string id="st_af_ice_descr">
+		<text>At first glance, this artefact resembles Kolobok. Some claim that it actually is Kolobok, its properties reinforced by exposure to a powerful electric field. Thanks to its unique properties, the artefact can significantly increase the bearer's muscle tone.</text>
+	</string>
+	<string id="st_af_ice_name">
+		<text>Snowflake</text>
+	</string>
+	<string id="st_af_medusa_descr">
+		<text>This gravitational artefact attracts and absorbs radioactive particles, reducing the effects of radiation on the body. Very common in the Zone and is unofficially used outside the Zone for treating acute radiation sickness in exceptional circumstances.</text>
+	</string>
+	<string id="st_af_medusa_name">
+		<text>Jellyfish</text>
+	</string>
+	<string id="st_af_mincer_meat_descr">
+		<text>This organic artefact consists of deformed, mutated animal tissue. When placed in a chemically contaminated area, Meat Chunk transforms the airborne chemicals into a mucous fluid.</text>
+	</string>
+	<string id="st_af_mincer_meat_name">
+		<text>Meat Chunk</text>
+	</string>
+	<string id="st_af_night_star_descr">
+		<text>This glowing artefact can generate a local directed low-gravity field. Widely used by stalkers along with Gravi, a similar artefact, to increase maximum load.</text>
+	</string>
+	<string id="st_af_night_star_name">
+		<text>Night Star</text>
+	</string>
+	<string id="st_af_soul_descr">
+		<text>A unique organic artefact with properties just as unique. Somehow it increases the body's overall recovery rate from damage of any kind, without accelerating the accumulation of toxins. Thanks to its effects and attractive appearance, this artefact is a valuable collector's item.</text>
+	</string>
+	<string id="st_af_soul_name">
+		<text>Soul</text>
+	</string>
+	<string id="st_af_vyvert_descr">
+		<text>This bizarrely-shaped artefact appears in places with increased gravitational activity. Acting as a kind of sponge that absorbs radioactive elements, this artefact provides protection from outside radiation as well as from radioactive particles that have already made their way into the body.</text>
+	</string>
+	<string id="st_af_vyvert_name">
+		<text>Wrenched</text>
+	</string>
+	<string id="st_af_compass_name"> <!--st_compass-->
+		<text>Compass</text>
+	</string>
+	<string id="st_af_compass_descr"> <!--st_compass_descr-->
+		<text>A rare artefact - it's been several years since one was found. The artefact can locate gaps in anomaly fields. It is believed that it can help one traverse the most complex anomaly fields completely unharmed. However, very few know how to handle it properly.</text>
+	</string>
+	<string id="st_af_oasis_heart_name"> <!--st_oasis_heart-->
+		<text>Heart of the Oasis</text>
+	</string>
+	<string id="st_af_oasis_heart_descr"> <!--st_oasis_heart_descr-->
+		<text>This artefact was found at the center of the legendary Oasis. It appears that the Heart is a crystallized plant, which has acquired the healing properties of the Oasis. Unlike the Oasis itself, however, this artefact is extremely radioactive.</text>
+	</string>
+
+<!-- Artefacts (Zone Expanded) -->
+	<string id="st_af_itcher_name">
+		<text>Itcher</text>
+	</string>  
+	<string id="st_af_itcher_descr">
+		<text>A formation of thermal nature. Itcher consists of a dense metamorphic rocky surface and a soft, yellow glowing core is from unknown organic nature. It actively consumes excessive heat and remains cool at all times.</text>
+	</string> 
+
+	<string id="st_af_pin_name">
+		<text>Pin</text>
+	</string>  
+	<string id="st_af_pin_descr">
+		<text>A small artefact formed by thermal anomalies in the Zone under extreme temperatures from an organ of a vascular plant. Pin is known to reduce body temperature and cool all objects in their vicinity, while also resonating on the opposite phase of psy-waves.</text>
+	</string>
+	
+	<string id="st_af_bracelet_name">
+		<text>Bracelet</text>
+	</string>  
+	<string id="st_af_bracelet_descr">
+		<text>Bracelet is formed from common species of bryophytes plants under high exposure to radioactive and chemical anomalies, which explains its organic nature. It provides substantial protection against all types of acids and it will slightly counter the harmful effects of incoming psy-waves.</text>
+	</string>
+	
+	<string id="st_af_sponge_name">
+		<text>Sponge</text>
+	</string>  
+	<string id="st_af_sponge_descr">
+		<text>Some suggest that Sponge is driven from basic form of organisms, while others believe its an advanced life form with self-awareness inherited from living creatures. This artefact will absorb radioactive particles from the body but is known to combust when exposed to fire.</text>
+	</string>
+	
+	<string id="st_af_ring_name">
+		<text>Ring</text>
+	</string>
+	<string id="st_af_ring_descr">
+		<text>A very small artefact of electric nature. It consists of two ring-shaped materials of organic nature, hence the given name. The spinning motion of both rings absorbs electrical current from relative sources and converts it into heat.</text>
+	</string>
+	
+	<string id="st_af_lobster_eyes_name">
+		<text>Lobster Eyes</text>
+	</string>  
+	<string id="st_af_lobster_eyes_descr">
+		<text>As the name suggests, this artefact has the shape of two eggs fused together. The outer surface is very thick, the high density of its formation might be the reason behind its deep colour. It resonates under the influence of psy-waves to some degree and absorbs the dangerous effect, while its gravitational field protects from physical strikes.</text>
+	</string> 
+	
+	<string id="st_af_black_spray_name">
+		<text>Black Spray</text>
+	</string>  
+	<string id="st_af_black_spray_descr">
+		<text>Black Spray is formed from vascular plants under exposure to dangerous psy-fields and electromagnetic waves. It has the ability to delay the transmission of light that enters it, as well as psy-waves surrounding it.</text>
+	</string> <!-- Due to the beautiful blue aura it emits, this is highly sought after by jewellers all over the world. -->
+
+	<string id="st_af_empty_name">
+		<text>Empty</text>
+	</string>  
+	<string id="st_af_empty_descr">
+		<text>Two disks of organic formation with nothing but empty space in between. Empty unique gravitation field formed in the centre stabilises the distance between the disks. This field increases the density of surrounding air and slows the body down while reducing friction, increasing protection against incoming projectiles.</text>
+	</string> 
+ 	
+	<string id="st_af_full_empty_name">
+		<text>Full Empty</text>
+	</string>  
+	<string id="st_af_full_empty_descr">
+		<text>Full Empty consists of two disks of organic formation connected by a unique gravitational field in between. All atoms entering the centre become interactive under the unknown effects of the field. Said field will remarkably stop incoming physical impacts and projectiles. However, the increase in density of surrounding air will hinder movement.</text>
+	</string> 
+	
+	<string id="st_af_death_lamp_name">
+		<text>Death Lamp</text>
+	</string>  
+	<string id="st_af_death_lamp_descr">
+		<text>Also referred as the "Seed of Satan", little is known about its origins, and nothing of value has been discovered so far. Death Lamp drains vitality and willpower from the user, often on such a scale that it induces dizziness and in extreme cases causes the user to faint.</text>
+	</string> 
+	
+	<string id="st_af_monolith_name">
+		<text>Volat Emerald</text>
+	</string>
+	<string id="st_af_monolith_descr">
+		<text>The origins of artefacts such as this one are a mystery. Volat Emerald projects a non-contact field that inhibits nearbly anomalous phenomena, granting the wearer a notable level of protection against most of the Zone's environmental hazards. However, holding it makes the flesh feel dry and flaky, the bones hard and stiff, and the ligaments in the joints squeaky and brittle.</text>
+	</string>
+	
+	<string id="st_af_black_name">
+        <text>Black Stone</text>
+    </string>
+    <string id="st_af_black_descr">
+        <text>Truly, an amazing thing. Black Stone protects against broadly considered adversity but instead is slowly killing the owner. Some stalkers suspect the artefact is a shard of the Monolith.</text>
+    </string>
+	
+	<!-- MLR -->
+	<string id="st_af_misery_bread_name">
+		<text>Anomalous bread</text>
+	</string>
+	<string id="st_af_misery_bread_descr">
+		<text>A piece of bread as dark as the soul of the person that left it.</text>
+	</string>
+</string_table>

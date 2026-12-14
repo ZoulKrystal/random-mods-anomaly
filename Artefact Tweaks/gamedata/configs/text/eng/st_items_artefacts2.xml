@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<!-- [Indescript] Better Junk Artefact Descriptions -->
+<string_table>
+  <string id="st_af_cocoon_name">
+    <text>Cocoon</text>
+  </string>
+  <string id="st_af_cocoon_descr">
+    <text>A small, irregularly-shaped artefact formed in gravitational anomalies. Its exterior structure resembles caterpillar silk and it emits a small gravitational field.</text>
+  </string>
+  <string id="st_af_cell_name">
+    <text>Cell</text>
+  </string>
+  <string id="st_af_cell_descr">
+    <text>An artefact formed in gravitational anomalies, likely due to intense localized magnetic fields. Its interior structure spins perpetually on its axis as long as it is not disturbed. Its small gravitational field can stop light physical strikes.</text>
+  </string>
+  <string id="st_af_fountain_name">
+    <text>Fountain</text>
+  </string>
+  <string id="st_af_fountain_descr">
+    <text>A common artefact with a bizarre shape formed in gravitational anomalies. It's known to absorb small amounts of radiation from the body.</text>
+  </string>
+  <string id="st_af_spaika_name">
+    <text>Spike</text>
+  </string>
+  <string id="st_af_spaika_descr">
+    <text>A common artefact formed in gravitational anomalies, that resembles petrified wood or bone. It emits a subtle gravitational field known to stop incoming light slashes.</text>
+  </string>
+  <string id="st_af_signet_name">
+    <text>Signet</text>
+  </string>
+  <string id="st_af_signet_descr">
+    <text>An artefact that appears to be a warped metal nut. Occasionally also called an "Amulet". Signet gravitational field can stop air gun pellets and birdshot. Some stalkers believe that wearing one of these brings good luck.</text>
+  </string>
+  <string id="st_af_repei_name">
+    <text>Thistle</text>
+  </string>
+  <string id="st_af_repei_descr">
+    <text>A common artefact spawned in gravitational anomalies. Despite their prickly appearances, Thistles seem incapable of penetrating flesh or damaging the body in any way, instead it will slowly close wounds and reduce lacerations to the skin.</text>
+  </string>
+  <string id="st_af_bat_name">
+    <text>Bat</text>
+  </string>
+  <string id="st_af_bat_descr">
+    <text>A rare and beautiful artefact, consisting of two irregularly-shaped "wings" protecting a lustrous spherical core. Bat will resonate on the opposite phase of psy-waves and reduce body temperature.</text>
+  </string>
+  <string id="st_af_sun_name">
+    <text>Sun</text>
+  </string>
+  <string id="st_af_sun_descr">
+    <text>A rare artefact that is very much appreciated by collectors. Its exterior shell is unremarkable, but if cracked like a geode, reveals a swirling luminous core that emits a constant source of warm yellow light. Sun provides slight protection from outside radiation as well as insulating from flames.</text>
+  </string>
+  <string id="st_af_ear_name">
+    <text>Heart</text>
+  </string>
+  <string id="st_af_ear_descr">
+    <text>A bizarrely-shaped artefact, whose crystalline core resembles a miniature human circulatory system. It has the ability to slowly regenerate tissue and organs of living beings.</text>
+  </string>
+  <string id="st_af_chelust_name">
+    <text>Chain</text>
+  </string>
+  <string id="st_af_chelust_descr">
+    <text>An unusual circular artefact, not to be confused with a Ring. Generates a strong gravitational field while nothing touches it. While in contact with a surface, the field becomes weak, barely stopping slight physical strikes.</text>
+  </string>
+  <string id="st_af_atom_name">
+    <text>Atom</text>
+  </string>
+  <string id="st_af_atom_descr">
+    <text>A rare and unusual artefact that resembles the old Bohr model of an atom. Not radioactive, but does produce a small amount of heat.</text>
+  </string>
+  <string id="st_af_lighthouse_name">
+    <text>Beacon</text>
+  </string>
+  <string id="st_af_lighthouse_descr">
+    <text>A clotted mass of superdense ferrous metals. The subtle light at the center is known to keep radioactive particles at bay, while the slighly conductive surface will absorb small amounts of electrical current.</text>
+  </string>
+  <string id="st_af_fire_loop_name">
+    <text>Knot</text>
+  </string>
+  <string id="st_af_fire_loop_descr">
+    <text>This artefact is occasionally formed in the extreme heat of thermal anomalies. Produces soft infrared emissions, which intensify metabolic processes, healing wounds slightly faster.</text>
+  </string>
+  <string id="st_af_zhelch_name">
+    <text>Scar</text>
+  </string>
+  <string id="st_af_zhelch_descr">
+    <text>This artefact allegedly has a calming effect on the human nervous system when held close to the body. It keeps body temperature at normal levels while preveting small amounts of heat from increasing it.</text>
+  </string>
+  <string id="st_af_sandstone_name">
+    <text>Sandstone</text>
+  </string>
+  <string id="st_af_sandstone_descr">
+    <text>An artefact sometimes formed in extreme temperature anomalies. It emits a weak thermal field that will slighly melt incoming metallic projectiles, reducing their effectiveness.</text>
+  </string>
+  <string id="st_af_kislushka_name">
+    <text>Sourpuss</text>
+  </string>
+  <string id="st_af_kislushka_descr">
+    <text>A hollow spherical artefact resembling a transparent parchment of some sorts. Covered with a layer of film, it is pleasant to the touch. Can neutralize small amounts of chemical poison.</text>
+  </string>
+  <string id="st_af_black_angel_name">
+    <text>Black Angel</text>
+  </string>
+  <string id="st_af_black_angel_descr">
+    <text>An artefact of anomalous minerals that has been twisted into an ominous semi-symmetrical formation. Black Angel provides a insulating effect against low heat sources.</text>
+  </string>
+  <string id="st_af_grapes_name">
+    <text>Grapes</text>
+  </string>
+  <string id="st_af_grapes_descr">
+    <text>A heavy artefact sometimes found in gravitational anomalies, it resembles drops of green-tinted amber twisted together. Grapes weak gravitational field is known to protect from physical strikes.</text>
+  </string>
+  <string id="st_af_skull_miser_name">
+    <text>Miser's skull</text>
+  </string>
+  <string id="st_af_skull_miser_descr">
+    <text>A light and fragile artefact consisting of interlinked strands of anomalous plant fibers. It is known to protect from chemical agents to a certain degree.</text>
+  </string>
+  <string id="st_af_star_phantom_name">
+    <text>Phantom Star</text>
+  </string>
+  <string id="st_af_star_phantom_descr">
+    <text>This artefact appears to be a plasma-like substance suspended within a striated transparent shell. Known to interact with psy-waves, Phantom Star can neutralize their effect, although not very effectively.</text>
+  </string>
+  <string id="st_af_medallion_name">
+    <text>Medal</text>
+  </string>
+  <string id="st_af_medallion_descr">
+    <text>An artefact consisting of a small hoop embedded with four triangular shapes, with a small central sphere embedded in the middle. Medal is known for its ability to disintegrate small amounts of shrapnel.</text>
+  </string>
+  <string id="st_af_peas_name">
+    <text>Moon</text>
+  </string>
+  <string id="st_af_peas_descr">
+    <text>An artefact shaped like a lunar crescent. The exterior shell continuously generates a very dim light which repels small amounts of radioative particles.</text>
+  </string>
+  <string id="st_af_generator_name">
+    <text>Generator</text>
+  </string>
+  <string id="st_af_generator_descr">
+    <text>This anomalous disk generates a strong, small electromagnetic field. It can easily be made to spin perpetually on its axis, which makes it absorb nearby sources of electricity.</text>
+  </string>
+  <string id="st_af_ball_name">
+    <text>Ball</text>
+  </string>
+  <string id="st_af_ball_descr">
+    <text>Despite appearing as a mottled ball of dirt and rock, this artefact is unusually light and bouncy, hence its name. It is believed to be a product of electrical anomalies. It will bounce off physical strikes, reducing their effectiveness.</text>
+  </string>
+  <string id="st_af_fonar_name">
+    <text>Lamp</text>
+  </string>
+  <string id="st_af_fonar_descr">
+    <text>This light, glassy artefact emits a modest amount of near-ultraviolet light. It prevents small amounts of radiation from reaching nearby surfaces.</text>
+  </string>
+  <string id="st_af_tapeworm_name">
+    <text>Tapeworm</text>
+  </string>
+  <string id="st_af_tapeworm_descr">
+    <text>This artefact is pure silicon dioxide, twisted into an unusual shape and color by electrical anomalies. Slighly conductive.</text>
+  </string>
+  <string id="st_af_moh_name">
+    <text>Moss</text>
+  </string>
+  <string id="st_af_moh_descr">
+    <text>An artefact formed in electrial anomalies. It has a sharp, jagged appearance but is actually quite soft and pleasing to the touch. Moss is known to slowly "eat" radiation from the body.</text>
+  </string>
+  <string id="st_af_serofim_name">
+    <text>Seraphim</text>
+  </string>
+  <string id="st_af_serofim_descr">
+    <text>An artefact sometimes found in electrical anomalies, consisting of several concentric spheres bound together. Slighly conductive.</text>
+  </string>
+  <string id="st_af_elektron_name">
+    <text>Electron</text>
+  </string>
+  <string id="st_af_elektron_descr">
+    <text>This artefact is a product of electrical anomalies. Electron converts small amounts of friction into body energy.</text>
+  </string>
+  <string id="st_af_kogot_name">
+    <text>Claw</text>
+  </string>
+  <string id="st_af_kogot_descr">
+    <text>A beautiful glass-like artefact occasionally fished out of electrostatic anomalies. It is known to slighly reduce the effectiveness of incoming cuts and slashes.</text>
+  </string>
+  <string id="st_af_vaselisk_name"> <!-- Unused -->
+    <text>Basilisk</text>
+  </string>
+  <string id="st_af_vaselisk_descr">
+    <text>One of the few artefacts in the Zone which copes well with all kinds of physical influences on its owner.</text>
+  </string>
+  <string id="st_af_geliy_name"> <!-- Unused -->
+    <text>Helium</text>
+  </string>
+  <string id="st_af_geliy_descr">
+    <text>A bright (literally) representative of the family of electrostatic artefacts. It gives off a gaseous substance that has a beneficial effect on the body. Due to its high efficiency, it is in large demand.</text>
+  </string>
+  <string id="st_af_gimlet_name"> <!-- Unused -->
+    <text>Gimlet </text>
+  </string>
+  <string id="st_af_gimlet_descr">
+    <text>The bowl-shaped petals of this artefact can release a powerful stimulant vapor which can alter the balance of human hormones. Of little use to stalkers, it is very much sought after for medical research. \n \n</text>
+  </string>
+  <string id="st_af_dragon_eye_name">
+    <text>Dragon's eye</text>
+  </string>
+  <string id="st_af_dragon_eye_descr">
+    <text>This artefact is sometimes formed in thermal anomalies, and has the appearance of a reptile's eye. It has the ability to increase the speed of wound healing.</text>
+  </string>
+  <string id="st_arty_save"> <!-- Unused -->
+    <text>Eye of the Noosphere</text>
+  </string>
+  <string id="st_arty_save_descr">
+    <text>One of the most mysterious artefacts in the Zone, the Eye of the Noosphere can transport its wielder back in time, even to escape death. A tight squeeze of the artefact activates its ability, creating a restoration point to go back to on activation or death. Frequent use can cause the artefact to change colour, but if discharged too frequently it may cease to function altogether. The Eye gradually restores its power over time, supposedly being fuelled by the anomalous energy of the Zone.</text>
+  </string>
+</string_table>

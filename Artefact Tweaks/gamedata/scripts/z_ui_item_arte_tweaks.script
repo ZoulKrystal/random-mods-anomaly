@@ -1,0 +1,115 @@
+-- Please edit in Windows 1251
+
+local string_find = string.find
+local string_gsub = string.gsub
+local gc = game.translate_string
+
+local clr_g  = utils_xml.get_color("d_green")
+local clr_y  = utils_xml.get_color("yellow")
+local clr_o  = utils_xml.get_color("d_orange")
+local clr_r  = utils_xml.get_color("d_red")
+
+local clr_b  = utils_xml.get_color("d_cyan")
+local clr_b1 = utils_xml.get_color("pda_blue")
+local clr_b2 = utils_xml.get_color("d_blue")
+local clr_p  = utils_xml.get_color("d_purple")
+
+local clr_w  = utils_xml.get_color("pda_white")
+local clr_w1  = utils_xml.get_color("ui_white")
+
+local clr_1  = utils_xml.get_color("ui_gray_2")
+local clr_2  = utils_xml.get_color("ui_gray_1")
+local clr_3  = utils_xml.get_color("ui_gray_3")
+
+local str_tbl             = {}
+
+local arty_rad = 0.0001722 -- 2 mSv/s
+
+
+local old_refresh = ui_item.refresh_strings
+ui_item.refresh_strings = function()
+	old_refresh()
+
+	str_tbl.properties = gc("st_itm_desc_properties")
+	str_tbl.valuable = gc("st_itm_desc_valuable")
+	str_tbl.tech = gc("st_itm_desc_tech")
+
+	str_tbl.lead_box_storage = gc("st_itm_desc_lead_box_storage")
+	str_tbl.lead_box_capacity = gc("st_itm_desc_lead_box_capacity")
+	str_tbl.lead_box_isolation = gc("st_itm_desc_lead_box_isolation")
+	str_tbl.lead_box_empty = gc("st_itm_desc_lead_box_empty")
+	str_tbl.lead_box_full = gc("st_itm_desc_lead_box_full")
+
+	str_tbl.arty_rad_none = gc("st_itm_desc_arty_rad_none")
+	str_tbl.arty_rad_low = gc("st_itm_desc_arty_rad_low")
+	str_tbl.arty_rad_avg = gc("st_itm_desc_arty_rad_avg")
+	str_tbl.arty_rad_high = gc("st_itm_desc_arty_rad_high")
+	str_tbl.arty_rad_veryhigh = gc("st_itm_desc_arty_rad_veryhigh")
+	str_tbl.arty_rad_heal_low = gc("st_itm_desc_arty_rad_heal_low")
+	str_tbl.arty_rad_heal_avg = gc("st_itm_desc_arty_rad_heal_avg")
+	str_tbl.arty_rad_heal_high = gc("st_itm_desc_arty_rad_heal_high")
+	str_tbl.arty_rad_heal_veryhigh = gc("st_itm_desc_arty_rad_heal_veryhigh")
+end
+
+
+local old_bdf = ui_item.build_desc_footer
+ui_item.build_desc_footer = function(obj, sec, str)
+	str = old_bdf(obj, sec, str)
+	local _str = ""
+	
+	-- ts is present even when its 0 :wilted_rose:
+	if ini_sys:r_float_ex(sec,"repair_part_bonus") and ini_sys:r_float_ex(sec,"repair_part_bonus") <= 0 then
+		str = string_gsub(str, "([^\n]*)%%[^\n]-•[^\n]-repair bonus[^\n]*", "%1")
+	end
+	-- fix new line
+	if string_find(str, "\\n$") and not string_find(str, "\\n \\n$") then
+		str = str .. " \\n "
+	elseif string_find(str, "%.$") then
+		str = str .. " \\n "
+	end
+
+	if string_find(sec,"af_") or string_find(sec,"monolith_shard") then
+		if not ((string_find(sec, "(lead.-_box)",3)) or (string_find(sec, "(af.-_iam)",3)) or (string_find(sec, "(af.-_aac)",3)) or (string_find(sec, "(af.-_aam)",3))) then
+			_str = clr_3 .. str_tbl.properties .. ": \\n "
+			_str = _str .. clr_b .. " • " .. clr_2 .. " " .. str_tbl.valuable .. "\\n "
+			local rad_heal = ini_sys:r_float_ex(sec,"radiation_restore_speed")
+			if rad_heal <= arty_rad * -4 then
+				_str = _str .. clr_g .. " • " .. clr_2 .. " " .. str_tbl.arty_rad_heal_veryhigh .. "\\n "
+			elseif rad_heal <= arty_rad * -3 then
+				_str = _str .. clr_g .. " • " .. clr_2 .. " " .. str_tbl.arty_rad_heal_high .. "\\n "
+			elseif rad_heal <= arty_rad * -2 then
+				_str = _str .. clr_g .. " • " .. clr_2 .. " " .. str_tbl.arty_rad_heal_avg .. "\\n "
+			elseif rad_heal <= arty_rad * -1 then
+				_str = _str .. clr_g .. " • " .. clr_2 .. " " .. str_tbl.arty_rad_heal_low .. "\\n "
+			elseif rad_heal == 0 then
+				_str = _str .. clr_1 .. " • " .. clr_2 .. " " .. str_tbl.arty_rad_none .. "\\n "
+			elseif rad_heal <= arty_rad then
+				_str = _str .. clr_y .. " • " .. clr_2 .. " " .. str_tbl.arty_rad_low .. "\\n "
+			elseif rad_heal <= arty_rad * 2 then
+				_str = _str .. clr_y .. " • " .. clr_2 .. " " .. str_tbl.arty_rad_avg .. "\\n "
+			elseif rad_heal <= arty_rad * 3 then
+				_str = _str .. clr_o .. " • " .. clr_2 .. " " .. str_tbl.arty_rad_high .. "\\n "
+			elseif rad_heal <= arty_rad * 4 then
+				_str = _str .. clr_r .. " • " .. clr_2 .. " " .. str_tbl.arty_rad_veryhigh .. "\\n "
+			end
+		elseif string_find(sec, "(lead.-_box)",3) then
+			_str = _str .. " \\n " -- another band aid
+			_str = _str .. clr_3 .. str_tbl.properties .. ": \\n "
+			_str = _str .. clr_b2 .. " • " .. clr_2 .. " " .. str_tbl.tech .. "\\n "
+			_str = _str .. clr_b .. " • " .. clr_2 .. " " .. str_tbl.valuable .. "\\n "
+			_str = _str .. clr_w1 .. " • " .. clr_2 .. " " .. str_tbl.lead_box_storage .. "\\n "
+			_str = _str .. clr_w1 .. " • " .. clr_2 .. " " .. str_tbl.lead_box_capacity .. "\\n "
+			_str = _str .. clr_w1 .. " • " .. clr_2 .. " " .. str_tbl.lead_box_isolation .. "\\n "
+			_str = _str .. clr_w1 .. " • " .. clr_2 .. " " .. str_tbl.lead_box_full .. "\\n "
+		end
+	elseif string_find(sec,"^lead_box$") then
+		_str = clr_3 .. str_tbl.properties .. ": \\n "
+		_str = _str .. clr_b2 .. " • " .. clr_2 .. " " .. str_tbl.tech .. "\\n "
+		_str = _str .. clr_w1 .. " • " .. clr_2 .. " " .. str_tbl.lead_box_storage .. "\\n "
+		_str = _str .. clr_w1 .. " • " .. clr_2 .. " " .. str_tbl.lead_box_capacity .. "\\n "
+		_str = _str .. clr_w1 .. " • " .. clr_2 .. " " .. str_tbl.lead_box_empty .. "\\n "
+	end
+	str = str .. _str .. " \\n "
+	
+	return str
+end

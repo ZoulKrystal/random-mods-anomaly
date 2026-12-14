@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<string_table>
+    <!-- Generic -->
+	<string id="st_itm_desc_valuable">
+		<text>valuable</text>
+	</string>
+    <string id="st_itm_desc_tech">
+		<text>technological item</text>
+	</string>
+
+    <!-- Lead Box -->
+    <string id="st_itm_desc_lead_box_storage">
+		<text>artefact storage device</text>
+	</string>
+    <string id="st_itm_desc_lead_box_capacity">
+		<text>maximum capacity:%c[ui_gray_1] 1</text>
+	</string>
+    <string id="st_itm_desc_lead_box_isolation">
+		<text>full isolation</text>
+	</string>
+    <string id="st_itm_desc_lead_box_empty">
+		<text>state:%c[ui_gray_1] empty</text>
+	</string>
+    <string id="st_itm_desc_lead_box_full">
+		<text>state:%c[ui_gray_1] full</text>
+	</string>
+
+    <!-- Artefact -->
+    <string id="st_itm_desc_arty_rad_none">
+		<text>no radiation output</text>
+	</string>
+    <string id="st_itm_desc_arty_rad_low">
+		<text>low radiation output</text>
+	</string>
+    <string id="st_itm_desc_arty_rad_avg">
+		<text>average radiation output</text>
+	</string>
+    <string id="st_itm_desc_arty_rad_high">
+		<text>high radiation output</text>
+	</string>
+    <string id="st_itm_desc_arty_rad_veryhigh">
+		<text>very high radiation output</text>
+	</string>
+    <string id="st_itm_desc_arty_rad_heal_low">
+		<text>low radiation absorption</text>
+	</string>
+    <string id="st_itm_desc_arty_rad_heal_avg">
+		<text>average radiation absorption</text>
+	</string>
+    <string id="st_itm_desc_arty_rad_heal_high">
+		<text>high radiation absorption</text>
+	</string>
+    <string id="st_itm_desc_arty_rad_heal_veryhigh">
+		<text>very high radiation absorption</text>
+	</string>
+</string_table>

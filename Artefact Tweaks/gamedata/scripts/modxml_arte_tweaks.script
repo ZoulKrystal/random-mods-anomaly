@@ -1,0 +1,20 @@
+function change_xml_text(xml_obj, string_id, new_text)
+	local res = xml_obj:query(string.format("string[id=%s] > text", string_id))
+		if res[1] then
+			local el = res[1]
+			local el_text = xml_obj:getText(el)
+			if el_text then 
+				xml_obj:setText(el, new_text)
+			end
+		end
+	end
+
+function on_xml_read()
+    RegisterScriptCallback("on_xml_read", function(xml_file_name, xml_obj)
+		
+        if xml_file_name == [[text\eng\st_items_tools.xml]] then
+			change_xml_text(xml_obj, "st_lead_box_name", "Lead-lined metal container")
+			change_xml_text(xml_obj, "st_lead_box_descr", "The lead-lined metal container (LLMC) is a simple metal box with thick walls and foam inserts as well as a heavy lid with pressure-sealing mechanism. Specifically designed for transporting radioactive materials, in the Zone LLMC is most commonly employed as artefact storage and transportation device. It stops all radiation from leaking, thus ensuring safety of the user when in possession of artefacts. However, the device cannot be attached to the belt, which means that both positive and negative properties of artefacts won't apply.\\n \\n")
+		end
+    end)
+end
