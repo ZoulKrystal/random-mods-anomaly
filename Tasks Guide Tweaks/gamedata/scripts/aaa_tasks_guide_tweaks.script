@@ -112,7 +112,7 @@ tasks_guide.prec_1 = function(actor, npc)
 	local squad = get_object_squad(npc)
 	local squad_id = squad and squad.id
 
-    if not db.actor then return false end
+    if not db.actor or not squad then return false end
 
 	--[[
     local rank = db.actor:character_rank()
@@ -124,7 +124,7 @@ tasks_guide.prec_1 = function(actor, npc)
 	-- Compare actor rank with squad average
 	local k_rank = 0
 	local k_squad_count = 0
-	for k in get_object_squad(npc):squad_members() do
+	for k in squad:squad_members() do
 		k_squad_count = k_squad_count + 1
 		local k_st = db.storage[k.id]
 		local k_member = k_st and k_st.object
