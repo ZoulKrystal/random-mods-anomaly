@@ -10,7 +10,7 @@
 	<string id="ui_mcm_device_tweaks_slot_only">
 		<text>Stop dosimeter/anomaly detector sounds from inventory</text>
 	</string>
-	<string id="ui_mcm_device_tweaks_geiger_key">
-		<text>Enable dosimeter key</text>
+	<string id="ui_mcm_device_tweaks_geiger_msg">
+		<text>Enable dosimeter message on key</text>
 	</string>
 </string_table>

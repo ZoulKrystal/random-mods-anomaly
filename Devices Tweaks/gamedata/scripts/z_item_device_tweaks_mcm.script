@@ -3,11 +3,10 @@
 -- Merged Ishmaeel GeigerHush
 
 local slot_only = false
-local geiger_key = true
+local geiger_msg = true
 
 local rad_unit = game.translate_string("st_msv")
 local holding_shift = false
-local dosimeter_env_rads_mode = false
 
 -- GeigerHush
 local next_touchy = 0
@@ -57,7 +56,7 @@ item_device.on_key_release = function(key)
 		end
 		
 	-- Dosimeter keybind (Geiger has to be on slot)
-	elseif (bind == key_bindings.kCUSTOM14) and geiger_key then
+	elseif (bind == key_bindings.kCUSTOM14) then
 		local device_geiger = item_device.device_geiger
 		local obj_geiger = db.actor:object(device_geiger)
 		local detector = db.actor:item_in_slot(9)
@@ -65,13 +64,15 @@ item_device.on_key_release = function(key)
 		if (obj_geiger and item_device.drain_device_on_event(obj_geiger, device_geiger, 2)) then
 		
 			if (holding_shift) then
-				dosimeter_env_rads_mode = not dosimeter_env_rads_mode
-				dosimeter_mode_string = dosimeter_env_rads_mode and game.translate_string("st_environment_rads") or game.translate_string("st_actor_rads")
+				item_device.dosimeter_env_rads_mode = not item_device.dosimeter_env_rads_mode
+				dosimeter_mode_string = item_device.dosimeter_env_rads_mode and game.translate_string("st_environment_rads") or game.translate_string("st_actor_rads")
+				if not geiger_msg and device_geiger ~= db.actor:active_detector():section() then return end
 				actor_menu.set_msg(1, game.translate_string("st_dosimeter_mode")..": "..dosimeter_mode_string , 3)
 				return
 			end
-		
-			local rads = dosimeter_env_rads_mode and math.floor(level.get_env_rads()*2500) or math.floor(db.actor.radiation*10000*0.387)
+
+			if not geiger_msg then return end
+			local rads = item_device.dosimeter_env_rads_mode and math.floor(level.get_env_rads()*2500) or math.floor(db.actor.radiation*10000*0.387)
 			actor_menu.set_msg(1,  tostring(rads) .. " " .. rad_unit , 2 )
 			utils_obj.play_sound("detectors\\geiger_1")
 		end
@@ -127,9 +128,9 @@ end
 -- DAO/Arrival Check
 if drx_da_main then
 	drx_da_main.notify_anomaly = function(anomaly, actor, distance_to_sqr, radius_sqr, custom_callback)
-		local obj_anomaly = device_anomaly and db.actor:object(device_anomaly)
+		local obj_anomaly = device_anomaly and actor:object(device_anomaly)
 		local detector = actor:active_detector()
-		local detector_slot = db.actor:item_in_slot(9)
+		local detector_slot = actor:item_in_slot(9)
 		local sec = detector and detector:section()
 		-- if equipped detector_anomaly
 		if sec and item_device.drain_device_on_event(obj_anomaly, device_anomaly, 1) and drx_da_main.detector_functions[sec] then
@@ -149,7 +150,7 @@ end
 
 local function on_option_change()
     slot_only = get_config("slot_only")
-	geiger_key = get_config("geiger_key")
+	geiger_msg = get_config("geiger_msg")
 end
 
 function on_game_start()
@@ -166,7 +167,7 @@ function on_mcm_load()
             {id = "title",                          type= "slide", link= "ui_options_slider_player", text="ui_mcm_device_tweaks_title", size= {512,50}, spacing= 20},
 
             {id = "slot_only", 			type = "check", val = 1, def=false},
-            {id = "geiger_key", 			type = "check", val = 1, def=true},
+            {id = "geiger_msg", 			type = "check", val = 1, def=true},
         }
     }
     return op
@@ -174,7 +175,7 @@ end
 
 local defaults = {
     ["slot_only"] = false,
-	["geiger_key"] = true,
+	["geiger_msg"] = true,
 }
 
 function get_config(key)
